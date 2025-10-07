@@ -1,0 +1,288 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Computer Engineering Portfolio</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <nav class="navbar">
+            <div class="container">
+                <a href="#" class="logo">Portfolio<span>.</span></a>
+                <div class="nav-toggle">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </div>
+                <ul class="nav-menu">
+                    <li><a href="#home" class="active">Home</a></li>
+                    <li><a href="#about">About</a></li>
+                    <li><a href="#skills">Skills</a></li>
+                    <li><a href="#projects">Projects</a></li>
+                    <li><a href="#experience">Experience</a></li>
+                    <li><a href="#contact">Contact</a></li>
+                </ul>
+            </div>
+        </nav>
+    </header>
+
+    <main>
+        <section id="home" class="hero">
+            <div class="container">
+                <p class="intro-text">Hello, my name is</p>
+                <h1>John Doe</h1>
+                <h2>I'm a <span class="typed-text"></span><span class="cursor">|</span></h2>
+                <p class="description">
+                    A passionate computer engineering student specializing in software development,
+                    embedded systems, and machine learning.
+                </p>
+                <div class="cta-buttons">
+                    <a href="#projects" class="btn primary">View My Work</a>
+                    <a href="#contact" class="btn secondary">Contact Me</a>
+                </div>
+                <div class="social-links">
+                    <a href="https://github.com" target="_blank" rel="noopener noreferrer" class="social-icon github"></a>
+                    <a href="https://linkedin.com" target="_blank" rel="noopener noreferrer" class="social-icon linkedin"></a>
+                    <a href="mailto:contact@example.com" class="social-icon email"></a>
+                </div>
+            </div>
+        </section>
+
+        <section id="about" class="about">
+            <div class="container">
+                <h2 class="section-title"><span>01.</span> About Me</h2>
+                <div class="about-content">
+                    <div class="about-image">
+                        <img src="https://images.pexels.com/photos/5940841/pexels-photo-5940841.jpeg?auto=compress&cs=tinysrgb&w=800" alt="John Doe">
+                    </div>
+                    <div class="about-text">
+                        <p>Hello! I'm John, a passionate Computer Engineering student with a focus on software development and hardware integration. My journey in technology began when I disassembled my first computer at age 12, curious about what made it work.</p>
+                        <p>Currently pursuing my Bachelor's degree in Computer Engineering at University of Technology, I specialize in embedded systems programming, full-stack web development, and machine learning applications.</p>
+                        <p>Outside of my academic pursuits, I'm an active contributor to open-source projects and regularly participate in hackathons and coding competitions.</p>
+                        <div class="education">
+                            <h3>Education</h3>
+                            <div class="education-item">
+                                <h4>Bachelor of Science in Computer Engineering</h4>
+                                <p>University of Technology</p>
+                                <p>Expected Graduation: May 2025</p>
+                                <p>GPA: 3.8/4.0</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="skills" class="skills">
+            <div class="container">
+                <h2 class="section-title"><span>02.</span> My Skills</h2>
+                <div class="skills-grid">
+                    <div class="skill-category">
+                        <div class="skill-icon code"></div>
+                        <h3>Programming</h3>
+                        <div class="skill-item">
+                            <span>JavaScript</span>
+                            <div class="progress-bar"><div style="width: 90%"></div></div>
+                        </div>
+                        <div class="skill-item">
+                            <span>Python</span>
+                            <div class="progress-bar"><div style="width: 85%"></div></div>
+                        </div>
+                        <div class="skill-item">
+                            <span>C/C++</span>
+                            <div class="progress-bar"><div style="width: 80%"></div></div>
+                        </div>
+                    </div>
+                    <div class="skill-category">
+                        <div class="skill-icon web"></div>
+                        <h3>Web Development</h3>
+                        <div class="skill-item">
+                            <span>HTML/CSS</span>
+                            <div class="progress-bar"><div style="width: 95%"></div></div>
+                        </div>
+                        <div class="skill-item">
+                            <span>React</span>
+                            <div class="progress-bar"><div style="width: 85%"></div></div>
+                        </div>
+                        <div class="skill-item">
+                            <span>Node.js</span>
+                            <div class="progress-bar"><div style="width: 80%"></div></div>
+                        </div>
+                    </div>
+                    <div class="skill-category">
+                        <div class="skill-icon hardware"></div>
+                        <h3>Hardware</h3>
+                        <div class="skill-item">
+                            <span>Arduino</span>
+                            <div class="progress-bar"><div style="width: 90%"></div></div>
+                        </div>
+                        <div class="skill-item">
+                            <span>Raspberry Pi</span>
+                            <div class="progress-bar"><div style="width: 85%"></div></div>
+                        </div>
+                        <div class="skill-item">
+                            <span>PCB Design</span>
+                            <div class="progress-bar"><div style="width: 75%"></div></div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="projects" class="projects">
+            <div class="container">
+                <h2 class="section-title"><span>03.</span> My Projects</h2>
+                <div class="project-filters">
+                    <button class="filter-btn active" data-filter="all">All</button>
+                    <button class="filter-btn" data-filter="web">Web</button>
+                    <button class="filter-btn" data-filter="hardware">Hardware</button>
+                    <button class="filter-btn" data-filter="ml">ML/AI</button>
+                </div>
+                <div class="projects-grid">
+                    <div class="project-card" data-category="hardware">
+                        <img src="https://images.pexels.com/photos/106399/pexels-photo-106399.jpeg?auto=compress&cs=tinysrgb&w=800" alt="Smart Home Project">
+                        <div class="project-content">
+                            <h3>Smart Home Control System</h3>
+                            <p>IoT-based system for monitoring and controlling smart home devices using Arduino and Raspberry Pi.</p>
+                            <div class="project-tags">
+                                <span>IoT</span>
+                                <span>Arduino</span>
+                                <span>Raspberry Pi</span>
+                            </div>
+                            <div class="project-links">
+                                <a href="https://github.com" target="_blank" rel="noopener noreferrer" class="github-link">GitHub</a>
+                                <a href="#" class="demo-link">Live Demo</a>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="project-card" data-category="ml">
+                        <img src="https://images.pexels.com/photos/210182/pexels-photo-210182.jpeg?auto=compress&cs=tinysrgb&w=800" alt="ML Project">
+                        <div class="project-content">
+                            <h3>Traffic Prediction Model</h3>
+                            <p>Machine learning model for predicting traffic patterns using historical data.</p>
+                            <div class="project-tags">
+                                <span>Python</span>
+                                <span>TensorFlow</span>
+                                <span>Data Analysis</span>
+                            </div>
+                            <div class="project-links">
+                                <a href="https://github.com" target="_blank" rel="noopener noreferrer" class="github-link">GitHub</a>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="project-card" data-category="web">
+                        <img src="https://images.pexels.com/photos/4483608/pexels-photo-4483608.jpeg?auto=compress&cs=tinysrgb&w=800" alt="Web Project">
+                        <div class="project-content">
+                            <h3>Inventory Management System</h3>
+                            <p>Full-stack web application for inventory tracking with real-time analytics.</p>
+                            <div class="project-tags">
+                                <span>React</span>
+                                <span>Node.js</span>
+                                <span>MongoDB</span>
+                            </div>
+                            <div class="project-links">
+                                <a href="https://github.com" target="_blank" rel="noopener noreferrer" class="github-link">GitHub</a>
+                                <a href="#" class="demo-link">Live Demo</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="experience" class="experience">
+            <div class="container">
+                <h2 class="section-title"><span>04.</span> Experience</h2>
+                <div class="timeline">
+                    <div class="timeline-item">
+                        <div class="timeline-content">
+                            <span class="date">2024</span>
+                            <h3>Software Engineering Intern</h3>
+                            <h4>TechCorp Inc.</h4>
+                            <p>Developed and maintained features for the company's main product using React and Node.js. Implemented real-time data visualization dashboards.</p>
+                        </div>
+                    </div>
+                    <div class="timeline-item">
+                        <div class="timeline-content">
+                            <span class="date">2023</span>
+                            <h3>Research Assistant</h3>
+                            <h4>University AI Lab</h4>
+                            <p>Conducted research on optimizing neural networks for embedded systems. Published findings in academic conferences.</p>
+                        </div>
+                    </div>
+                    <div class="timeline-item">
+                        <div class="timeline-content">
+                            <span class="date">2022</span>
+                            <h3>Web Development Lead</h3>
+                            <h4>Student Engineering Society</h4>
+                            <p>Led a team of 4 students to develop and maintain the society's website and member portal.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="contact" class="contact">
+            <div class="container">
+                <h2 class="section-title"><span>05.</span> Contact Me</h2>
+                <div class="contact-content">
+                    <div class="contact-info">
+                        <div class="info-item">
+                            <div class="icon email"></div>
+                            <div>
+                                <h4>Email</h4>
+                                <a href="mailto:john.doe@example.com">john.doe@example.com</a>
+                            </div>
+                        </div>
+                        <div class="info-item">
+                            <div class="icon phone"></div>
+                            <div>
+                                <h4>Phone</h4>
+                                <a href="tel:+1234567890">+1 (234) 567-890</a>
+                            </div>
+                        </div>
+                        <div class="info-item">
+                            <div class="icon location"></div>
+                            <div>
+                                <h4>Location</h4>
+                                <p>Boston, Massachusetts<br>United States</p>
+                            </div>
+                        </div>
+                        <div class="social-links">
+                            <h4>Follow Me</h4>
+                            <div class="social-icons">
+                                <a href="https://github.com" target="_blank" rel="noopener noreferrer" class="github"></a>
+                                <a href="https://linkedin.com" target="_blank" rel="noopener noreferrer" class="linkedin"></a>
+                                <a href="https://twitter.com" target="_blank" rel="noopener noreferrer" class="twitter"></a>
+                                <a href="https://instagram.com" target="_blank" rel="noopener noreferrer" class="instagram"></a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-left">
+                    <h2>John Doe<span>.</span></h2>
+                    <p>Computer Engineering student passionate about creating innovative solutions through technology.</p>
+                </div>
+                <div class="footer-right">
+                    <button id="scroll-top" aria-label="Scroll to top">↑</button>
+                    <p>&copy; <span id="current-year"></span> John Doe. All Rights Reserved.</p>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>Designed and built with ❤️ by John Doe</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
